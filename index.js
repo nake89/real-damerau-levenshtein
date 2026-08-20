@@ -55,8 +55,8 @@ function dam(str1, str2) {
           db = j;
         }
         d[getIndex(ROW_WIDTH, i, j)] = Math.min(d[getIndex(ROW_WIDTH, i - 1, j - 1)] + cost, d[getIndex(ROW_WIDTH, i, j - 1)] + 1, d[getIndex(ROW_WIDTH, i - 1, j)] + 1, d[getIndex(ROW_WIDTH, k - 1, l - 1)] + (i - k - 1) + (j - l - 1) + 1);
-        da[a.charCodeAt(i - 1)] = i;
       }
+      da[a.charCodeAt(i - 1)] = i;
     }
     return d[getIndex(ROW_WIDTH, a.length, b.length)];
   };
